@@ -1,0 +1,8 @@
+{
+  "1001": {
+    "name": "Alice Example",
+    "pin_hash": "39d41a1fd5b88702aa35b6cde505d476a393f36eed8e5794c3c5bc41b4a3c90e",
+    "balance": 3500.0,
+    "locked": false
+  }
+}
